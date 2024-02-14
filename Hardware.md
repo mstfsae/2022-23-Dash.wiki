@@ -20,6 +20,7 @@
 ## CAN.h
 [Download](https://www.arduino.cc/reference/en/libraries/can/)  
 [GitHub/Docs/Examples](https://github.com/sandeepmistry/arduino-CAN?tab=readme-ov-file) 
+This appears to not be used unless another library is dependent on it.
 
 ## CAN_config.h
 unfinished
